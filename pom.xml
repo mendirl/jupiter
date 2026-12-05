@@ -10,7 +10,7 @@
     <packaging>pom</packaging>
 
     <properties>
-        <java.version>25</java.version>
+        <java.version>27</java.version>
         <revision>999-SNAPSHOT</revision>
     </properties>
 
